@@ -47,8 +47,8 @@ tofu apply
 
 ## Notes
 
-- State is local per stack, encrypted with OpenTofu state encryption, and
-  gitignored, as is `.terraform/`.
+- State is encrypted with OpenTofu state encryption and kept per stack in
+  iCloud Drive (`Data/Infra/<stack>`); the path is set in each `.envrc`.
 - Records and buckets have `prevent_destroy`.
 - `_acme-challenge.*` TXT records change on every certificate renewal.
 
