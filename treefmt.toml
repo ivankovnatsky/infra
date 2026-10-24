@@ -1,0 +1,14 @@
+[formatter.nix]
+command = "nixfmt"
+includes = ["*.nix"]
+
+[formatter.terraform]
+command = "tofu"
+options = ["fmt"]
+includes = ["*.tf"]
+
+[formatter.prettier]
+command = "prettier"
+options = ["--write"]
+includes = ["*.md", "*.json", "*.yaml", "*.yml"]
+excludes = ["*secret.sops.json", ".secrets/*", "flake.lock"]
