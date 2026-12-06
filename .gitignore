@@ -1,6 +1,5 @@
-# Nix
+# direnv
 .direnv/
-result
 
 # Terraform/OpenTofu
 *.tfstate

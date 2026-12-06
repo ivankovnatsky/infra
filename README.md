@@ -12,8 +12,7 @@ cloudflare/
 .secrets/
   default.yaml      tofuStatePassphrase (state encryption)
 .sops.yaml          sops recipients (main GPG key)
-flake.nix           Dev shell: tofu, sops, cf-terraforming, flarectl
-treefmt.toml        Formatters for Nix, Terraform, Markdown
+treefmt.toml        Formatters for Terraform, Markdown, JSON, YAML
 ```
 
 Each stack is a directory with its own local, encrypted state and `.envrc`.
@@ -24,8 +23,12 @@ provider. Domains, record contents and tokens live only there.
 
 ## Setup
 
+Tools: `tofu` (OpenTofu), `sops`, `direnv`, `gh`, and for formatting
+`treefmt` and `prettier`. Optional: `cf-terraforming`, `flarectl`,
+`cloudflare-cli`, `terraform-docs`.
+
 ```bash
-direnv allow    # or: nix develop
+direnv allow    # in each stack directory
 ```
 
 Decryption needs the main GPG key in the local keyring.
