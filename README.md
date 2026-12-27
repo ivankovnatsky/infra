@@ -33,10 +33,10 @@ direnv allow    # in each stack directory
 
 Decryption needs the main GPG key in the local keyring.
 
-Create the private GitHub repo and push:
+Create repo:
 
 ```bash
-gh repo create ivankovnatsky/infra --private --source=. --remote=origin --push
+gh repo create ivankovnatsky/infra --public --source=. --remote=origin --push
 ```
 
 ## Usage
