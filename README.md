@@ -56,3 +56,7 @@ tofu apply
 - `_acme-challenge.*` TXT records change on every certificate renewal.
 
 Format everything with `treefmt`.
+
+## License
+
+[MIT](LICENSE)
